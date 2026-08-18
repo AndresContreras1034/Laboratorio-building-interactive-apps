@@ -1,0 +1,16 @@
+<resources>
+
+    <string name="app_name">Servicios de Educación Virtual</string>
+
+    <string name="find_service">Ver servicios</string>
+
+    <string name="services">Selecciona una categoría</string>
+
+    <string-array name="service_categories">
+        <item>foro</item>
+        <item>clases</item>
+        <item>evaluaciones</item>
+        <item>recursos</item>
+    </string-array>
+
+</resources>
